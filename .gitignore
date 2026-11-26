@@ -43,8 +43,14 @@ webapp/.venv/
 ehthumbs.db
 Thumbs.db
 
+# Word lock files
+~$*
+
 # IDEs
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+# Coworker Google Drive dump (source archive)
+Agnieszka DYSK /
