@@ -26,7 +26,6 @@ Ta baza jest narzędziem analitycznym, nie poradą prawną. Przed publikacją ko
 | Ustawy PL (UPNPR, UOKiK, UZNK, rolnictwo ekologiczne) | W mocy | B2C, kary UOKiK (już stosowane), B2B, zastrzeżone „eko/bio” |
 | Ustawa z 4.09.2026 r. (Dz.U. 2026 poz. 1353) | Ogłoszona 19.10.2026; wchodzi w życie **27.09.2027** | Transpozycja EmpCo / ECGT. Do tej daty nowe zakazy krajowe nie są naruszeniem już stwierdzonym |
 | Dyrektywa (UE) 2024/825 (EmpCo / ECGT) | Art. 4 ust. 1: stosowanie przepisów krajowych od **27.09.2026** | Data dyrektywy, nie data wejścia w życie ustawy polskiej |
-| Green Claims (COM(2023) 166) | Wniosek; negocjacje wstrzymane od czerwca 2025; formalnie „pending” | Wzorzec dowodzenia twierdzeń, **nie obowiązuje** |
 | SFDR, Taksonomia, ESPR, EUDR, CSDDD, EPBD, CPR 2024/3110, CountEmissionsEU 2026/1030 | Akty UE (różne daty stosowania) | Sektorowe ramy na „zielone” produkty/usługi |
 | Wytyczne ESMA nazw funduszy, raporty ESA o greenwashingu | Soft law / nadzór | Interpretacja i praktyka nadzorcza |
 | BREEAM, LEED | Dobrowolne standardy | Certyfikat budynku ≠ zeroemisyjność całej inwestycji |

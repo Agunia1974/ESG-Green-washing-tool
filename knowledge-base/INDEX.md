@@ -20,8 +20,6 @@ Pobrane z linków w `Przepisy.docx` oraz źródeł uzupełniających (ISAP PDF-y
 | uokik_2025 | Zarzuty greenwashing (VII 2025) | `uokik_*.pdf`, `uokik_komunikat.docx` | `extracts/uokik_*.txt` | Allegro, DHL, DPD, InPost + 9 postępowań wyjaśniających |
 | uokik_2026 | Zarzuty Bolt / Tchibo / Zara (19.01.2026) | `uokik_bolt_tchibo_zara.html`, `uokik_bolt_komunikat.docx` | `extracts/uokik_bolt_*.txt` | 4b/4a analogia UPNPR: flota, listek „eko”, Join Life |
 | ecgt | Dyrektywa (UE) 2024/825 | `ecgt.pdf` / `ecgt_html.html` | `extracts/ecgt.txt` | Pełny tekst PL; załącznik = czarna lista |
-| green_claims_swd | SWD(2022) 85 — link z docx | `green_claims_swd.pdf` (265 s.) | `extracts/green_claims_swd.txt` | To **ocena skutków**, nie projekt dyrektywy |
-| green_claims_proposal | COM(2023) 166 Green Claims | `green_claims_proposal.pdf` (80 s.) | `extracts/green_claims_proposal.txt` | Faktyczny projekt; status: wstrzymany |
 | sygnalisci | Ustawa o ochronie sygnalistów (Dz.U. z 2024 r. poz. 928) | `D20240928L.pdf` (RCL/ISAP, 17 s.) = `sygnalisci.pdf` | `extracts/D20240928L.txt`, `extracts/sygnalisci.txt` | Wdrożenie dyrektywy 2019/1937; w mocy (25.09.2024 / zewn. 25.12.2024). Detekcja i compliance greenwashingu: art. 3 ust. 1 (ochrona środowiska, ochrona konsumentów, rynki finansowe, bezpieczeństwo produktów), art. 16 (brak odpowiedzialności za ujawnienie tajemnicy przedsiębiorstwa), art. 19–20 (nieważność NDA), art. 30–34 (zewnętrzne kanały UOKiK, KNF, GIOŚ). |
 | kodeks_pracy | Ustawa z dnia 26 czerwca 1974 r. – Kodeks pracy (t.j. Dz.U. z 2023 r. poz. 1465 ze zm.) | `D19740141Lj.pdf` (ISAP, 183 s.) = `kodeks_pracy.pdf` | `extracts/kodeks_pracy.txt`, `extracts/D19740141Lj.txt` | Filar S (Social) w ESG; podstawa weryfikacji Social Washingu i naruszeń ECGT pkt 10a (zakaz przedstawiania wymogów prawa pracy jako dobrowolnych korzyści CSR/ESG). Równość wynagrodzeń (art. 18³c), zakaz zastępowania umów o pracę umowami cywilnoprawnymi (art. 22 § 1²), bezwzględnie darmowe BHP (art. 207 § 2¹, 237³), uprawnienia rodzicielskie i praca zdalna (art. 67¹⁹ § 6, 173¹, 188¹), mobbing (art. 94³), sankcje za wykroczenia (art. 281–283). |
 
@@ -109,4 +107,3 @@ Wyroki TSUE stosowane wobec firm w Polsce są w `knowledge/14_orzecznictwo_tsue.
 - Pełny technical manual BREEAM NC v7.1 — login BREEAM Projects; publiczne: FAQ v7.1.
 - Rozp. (WE) nr 66/2010 (EU Ecolabel) — EUR-Lex PDF/HTML pusty przy pobraniu; definicja „uznanej wysokiej efektywności” jest w ECGT.
 - Wytyczne UOKiK o oświadczeniach środowiskowych — zapowiedziane, **nieopublikowane** (IX 2026).
-- Green Claims: w docx podpięto SWD(2022) 85 zamiast COM(2023) 166; oba pliki są w `originals/`.

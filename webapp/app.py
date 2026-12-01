@@ -28,7 +28,6 @@ def meta():
     return {
         "as_of": rules["meta"]["as_of"],
         "ecgt_apply_from": rules["meta"]["ecgt_apply_from"],
-        "green_claims_status": rules["meta"]["green_claims_status"],
         "uokik_cases": rules["enforcement_pl"]["uokik_live_cases"],
         "max_mb": 15,
         "formats": sorted(ALLOWED),

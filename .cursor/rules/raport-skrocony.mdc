@@ -1,0 +1,26 @@
+---
+description: Raport skrócony audytu greenwashingu składa się jak skrócony raport MOWI, nie jak raport pełny.
+alwaysApply: true
+---
+
+# Raport skrócony
+
+Gdy użytkownik prosi o raport skrócony, skład jest taki jak `MOWI/Raport_Skrocony_Audytu_Greenwashingu_MOWI_com.docx` i funkcja `build_short_report()` w `MOWI/generuj_raporty_mowi_com.py`. Wzór: `generuj_raport_skrocony.py` oraz `wzory/WZOR_raport_skrocony.docx`. Rozdział „Forma raportu skróconego” w `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`.
+
+Nie składaj raportu skróconego klasą `ReportDoc` z `sklad_raportu.py`. Ta klasa jest formą raportu pełnego.
+
+Układ stron:
+
+- pas `#08181F`, logo po lewej, po prawej „Raport skrócony” i nazwa podmiotu, pod spodem pasek `#2F8DBC`
+- stopka jednoliniowa: instytut, „raport skrócony”, podmiot, numer „X / Y”
+- winieta, tytuł 20 pt, jeden podtytuł kursywą
+- zrzut na szerokość kolumny od razu pod tytułem, podpis kursywą pod zdjęciem
+- metryczka, lewa kolumna `#F4F7F8`
+- werdykt jako pas `#FDF2F4` z krawędzią `#BE123C`, od nowej strony
+- „1. Analiza wstępna” bez podrozdziału reżimu
+- „2. Ustalenia”: tabela trzech twierdzeń, które rozstrzygają werdykt, i zdanie, że to wycinek
+- „3. Szczegóły przypadków” od nowej strony: jeden przypadek, cytaty w pasach `#F4F7FB`
+- osobna strona „Kierunek naprawy” i pas „Dozwolone sformułowanie”
+- osobna strona „Pozostałe przypadki” jako karty oraz blok „Reszta po zakupie pełnej wersji”
+
+Treść prawna, kalendarz EmpCo i język oceny zostają z instrukcji. Werdykt i ustalenia tylko tam, gdzie przesłanki są spełnione. Forma bezosobowa. W ocenie: „czytelnik odnosi wrażenie, że”.

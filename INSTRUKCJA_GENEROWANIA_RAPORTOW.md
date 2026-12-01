@@ -7,9 +7,12 @@ Kalendarz i podstawy prawne aktualizuje komenda „Sprawdź nowe przepisy” wed
 Układ, ton i forma dokumentu mają odpowiadać wzorcowi składu obowiązującemu od 7 listopada 2026 r.:
 
 - materiał wejściowy: `wzory/WZOR_material_Libra_Partners.docx`
-- raport: `wzory/WZOR_raport.docx`, budowany przez `generuj_wzor_raportu.py` ze składu `sklad_raportu.py`
+- raport pełny: `wzory/WZOR_raport.docx`, budowany przez `generuj_wzor_raportu.py` ze składu `sklad_raportu.py`
+- raport skrócony: `wzory/WZOR_raport_skrocony.docx` oraz `generuj_raport_skrocony.py`, w układzie `build_short_report()` z `MOWI/generuj_raporty_mowi_com.py`
 
-`wzory/WZOR_raport_Libra_Partners.docx` jest wcześniejszym przykładem treści i nie jest wzorem składu. Wzorzec jest przykładem formy, nie treścią do skopiowania. Nowy raport opisuje wyłącznie badany dokument. Kolejny generator raportu korzysta z klasy `ReportDoc` w `sklad_raportu.py`.
+`wzory/WZOR_raport_Libra_Partners.docx` jest wcześniejszym przykładem treści i nie jest wzorem składu. Wzorzec jest przykładem formy, nie treścią do skopiowania. Nowy raport opisuje wyłącznie badany dokument. Kolejny generator raportu pełnego korzysta z klasy `ReportDoc` w `sklad_raportu.py`.
+
+Gdy użytkownik prosi o raport skrócony, formy pełnej się nie stosuje. Nie używa się `ReportDoc` ani układu z `wzory/WZOR_raport.docx`. Skład bierze się z `generuj_raport_skrocony.py` i `wzory/WZOR_raport_skrocony.docx`, w takim układzie stron, jaki ma `build_short_report()` w `MOWI/generuj_raporty_mowi_com.py`. Wzór tej formy jest w rozdziale „Forma raportu skróconego”.
 
 Opracowania własne w `opracowania/` są metodą oceny, nie katalogiem tez do wklejenia i nie opisem audytowanego podmiotu:
 
@@ -116,7 +119,7 @@ Gdy temat ma regulację szczególną, zacznij od niej. Ogólne przepisy o nieucz
 - Rozporządzenie nr 1924/2006 może obejmować przekaz kierowany do osób wykonujących zawód medyczny, jeżeli dotyczy żywności dla konsumenta końcowego. Tak wyrok TSUE z 14 lipca 2016 r., C-19/15, Innova Vital. Nie rozciąga to rozporządzenia na każdy komunikat B2B, w tym na pasze. Granicę ustal na podstawie rodzaju produktu i celu komunikacji.
 - Stanowcze zapewnienie o działaniu leczniczym składnika żywności jest czym innym niż informacja o działaniu wspomagającym. Analogia: Sąd Okręgowy w Łodzi, wyrok z 5 września 2014 r., X GC 1024/13. Data 19 września 2014 r. w SAOS jest datą publikacji uzasadnienia, nie datą wyroku. Nie przenoś oceny suplementu na każde zdanie o żywności. Sprawdź dokładne brzmienie i warunki dopuszczalności w rozporządzeniu nr 1924/2006.
 - „Naturalny”: śladowe pozostałości albo nieopisany dodatek nie przesądzają bezprawności określenia. Ustal rzeczywisty skład, przetworzenie i znaczenie dla konsumenta. Wyrok TSUE z 4 kwietnia 2000 r., C-465/98, Darbo, zapadł na wcześniejszej dyrektywie; dziś art. 7 rozporządzenia nr 1169/2011. Wartość pomocnicza.
-- Finanse, transport, moda, budownictwo, chemia: z mapy w `knowledge-base/knowledge/` wybierz akt (SFDR, taksonomia, CountEmissionsEU, EUDR, ESPR, EPBD, CLP, BPR i pozostałe), potem otwórz jego tekst w EUR-Lex albo ISAP. Nie dopisuj obowiązku, którego w tekście nie ma. Wniosek Green Claims, COM(2023) 166, nie jest prawem. Może służyć tylko jako opis dobrej praktyki dowodowej i tylko z tym zastrzeżeniem.
+- Finanse, transport, moda, budownictwo, chemia: z mapy w `knowledge-base/knowledge/` wybierz akt (SFDR, taksonomia, CountEmissionsEU, EUDR, ESPR, EPBD, CLP, BPR i pozostałe), potem otwórz jego tekst w EUR-Lex albo ISAP. Nie dopisuj obowiązku, którego w tekście nie ma. Wniosek Green Claims, COM(2023) 166, nie jest źródłem oceny: Komisja zrezygnowała z tego prawodawstwa.
 
 ## 7. Skala ryzyka
 
@@ -143,10 +146,21 @@ W dokumencie nie używa się kodów angielskich ani nawiasów w rodzaju „KOD C
 
 Od 27 września 2027 r. spełniony zakaz z ustawy może uzasadniać werdykt czerwony. Nadal tylko przy pełnych przesłankach.
 
+# PRZEGLĄD WITRYNY
+
+Gdy materiałem jest strona internetowa, audyt nie kończy się na stronie z hasłem ani na pierwszym przycisku.
+
+1. Przejdź całą publiczną witrynę: menu, stopkę, mapę strony, aktualności oraz zakładki dla inwestorów, ESG, odpowiedzialności i plików do pobrania.
+2. Zbierz każdy powiązany plik (PDF, DOCX, XLSX), także wtedy, gdy leży w innej części witryny niż hasło. Nowsze oświadczenie w zakładce dla inwestorów wchodzi do materiału, nawet gdy przycisk przy haśle otwiera starszy plik.
+3. Otwórz każdy plik, na którym twierdzenie może się oprzeć: oświadczenie o zrównoważonym rozwoju, atestację, politykę, certyfikat. Gdy plik PDF nie ma warstwy tekstu, odczytaj strony z rozdziałów, od których zależy twierdzenie: cele, działania, wskaźniki, zakres, rok. Spis treści ani kilka pierwszych stron nie zamykają oceny.
+4. Zdanie na stronie porównaj z najnowszym oświadczeniem o tym samym temacie, nie tylko z plikiem otwieranym przez przycisk. Gdy się różnią, przypadek zapisuje oba: co otwiera przycisk i co zawiera inna część witryny.
+5. Dokument z innej części może zawęzić wzór do publikacji. Sam nie poprawia szerokiego zdania na stronie. Do wzoru wchodzą tylko fakty, które ten dokument podaje, z rokiem, zakresem i metodą. Różnicy w inwentaryzacji emisji nie publikuj jako skutku nazwanych inicjatyw, jeżeli dokument tego skutku tym inicjatywom nie przypisuje.
+6. Przed zamknięciem audytu wypisz otwarte pliki i przeczytane rozdziały. Jeżeli powiązane oświadczenie nie zostało przeczytane w rozdziałach, od których zależy twierdzenie, audyt nie jest skończony.
+
 # ZAKRES RAPORTU (w języku polskim, styl formalny audytu prawnego)
 
 1. Nagłówek strony w identyfikacji ESG Institute: pas #08181F, logo po lewej, po prawej sygnatura „Sygn. ESG/RRRR/MM/DD” i linia „Raport audytu regulacyjnego i środowiskowego”. W treści nie ma kickera z kropką środkową. Tytuł „Audyt Ryzyk Greenwashingu: <NAZWA PODMIOTU WIELKIMI LITERAMI>”. Podtytuł to dwie linie zakresu: co zweryfikowano, z jakiego źródła i na jaki stan. Kalendarz ustaw i rozdzielenie prawa obowiązującego od standardu EmpCo idą do podrozdziału „Reżim prawny” w analizie wstępnej, nie do podtytułu.
-2. Metryczka: Badany podmiot (nazwa, grupa, adres — jeśli są w dokumencie), Przedmiot audytu, Sektor działalności, Reżim prawny (lista aktów faktycznie zastosowanych oraz jedno zdanie, czy czarna lista EmpCo jest już prawem polskim), Data audytu, Werdykt operacyjny. Lewa kolumna ma tło #F4F6F5 i ciemny tekst. Polemika o datach wejścia w życie nie wchodzi do metryczki.
+2. Metryczka: Badany podmiot (nazwa, grupa, adres — jeśli są w dokumencie), Przedmiot audytu, Sektor działalności, Reżim prawny (lista aktów faktycznie zastosowanych oraz jedno zdanie, czy czarna lista EmpCo jest już prawem polskim), Data audytu, Werdykt operacyjny. Lewa kolumna ma tło #F4F6F5 i ciemny tekst. Polemika o datach wejścia w życie nie wchodzi do metryczki. Przedmiot audytu wymienia strony i pliki faktycznie otwarte, w tym dokument z innej części witryny niż hasło, oraz rozdziały, które zdecydowały o ocenie.
 3. Werdykt: poziom, etykieta jak wyżej, 2–4 zdania. Wskaż przepis obowiązujący. Przyszłego standardu nie przedstawiaj jako naruszenia już stwierdzonego.
 4. Analiza wstępna: 2–3 akapity — czym zajmuje się podmiot, jaką narrację buduje, które twierdzenia spełniają przesłanki przepisu obowiązującego.
 5. Ustalenia: każde odrębne twierdzenie, które te przesłanki spełnia, jako osobny przypadek, od najwyższego ryzyka. Dla każdego:
@@ -160,9 +174,9 @@ Od 27 września 2027 r. spełniony zakaz z ustawy może uzasadniać werdykt czer
    - remediation: co usunąć lub zmienić i gdzie; tu trafiają także zakazy redakcyjne i warunki, których nie drukuje się na stronie,
    - allowed_claim: wyłącznie tekst, który klient może opublikować (zob. sekcję „Dozwolone sformułowanie”), albo null, gdy twierdzenia nie da się uratować, z wyjaśnieniem w remediation.
    Nie pomijaj twierdzenia, które spełnia przesłanki. Nie zgłaszaj twierdzenia, które ich nie spełnia.
-6. Porównanie — tylko jeśli dokument porównuje. Najpierw rozstrzygnij, czy jest to reklama porównawcza w sensie pkt 5 zasad oceny. Jest to osobny test porównywalności i sprawdzalności, nie skrót rozdziału 3 (zob. sekcję „Rozdział porównania”). Tabela: Kryterium porównawcze | Twierdzenie podmiotu | Rzeczywisty stan prawno-środowiskowy. Jeżeli porównanie da się utrzymać po doprecyzowaniu założeń, napisz to. Nie żądaj usunięcia tylko dlatego, że kategorie są zestawione.
+6. Porównanie — tylko jeśli dokument porównuje. Najpierw rozstrzygnij, czy jest to reklama porównawcza w sensie pkt 5 zasad oceny. Jest to osobny test porównywalności i sprawdzalności, nie skrót rozdziału 3 (zob. sekcję „Rozdział porównania”). Tabela: Kryterium porównawcze | Twierdzenie podmiotu | Rzeczywisty stan prawno-środowiskowy. Jeżeli porównanie da się utrzymać po doprecyzowaniu założeń, napisz to. Nie żądaj usunięcia tylko dlatego, że kategorie są zestawione. Gdy dokument nie zestawia swojego produktu z innym produktem, materiałem albo konkurentem, rozdziału nie drukuj. Nie wstawiaj zdania, że test nie miał przedmiotu. Ryzyka, rekomendacje i wniosek numeruj wtedy bez luki.
 7. Ryzyka: 2–4 pozycje oparte na ustaleniach. Kara Prezesa UOKiK do 10% obrotu — gdy jest praktyka naruszająca prawo już obowiązujące. Roszczenia z ustawy o zwalczaniu nieuczciwej konkurencji — gdy reklama porównawcza została rzeczywiście zakwalifikowana. Osobno: standard EmpCo od 27 września 2027 r., jeżeli twierdzenia dokumentu wejdą wtedy w nowe zakazy. Ryzyko dla raportowania CSRD klientów — tylko gdy dokument temu służy.
-8. Rekomendacje: cztery etapy, terminy od daty audytu, treść dopasowana do ustaleń. W nagłówku etapu nie wpisuj daty kalendarzowej. Kategorie terminu, w tej kolejności: „natychmiast”, „W ciągu 7 dni od audytu”, „W ciągu 30 dni od audytu”, „po zamknięciu etapu 3”. Etap natychmiastowy obejmuje tylko naruszenia prawa obowiązującego. Twierdzenia, które staną się zakazane 27 września 2027 r., daj w etapie przed tą datą, nie w natychmiastowym pull-off. Dalsze etapy: korekta materiałów, metodyka i dowody, sformułowania dopuszczalne oraz szkolenie. Data audytu, daty ważności certyfikatów i daty ze źródeł zostają w treści raportu.
+8. Rekomendacje: cztery etapy, terminy od daty audytu, treść dopasowana do ustaleń. W nagłówku etapu nie wpisuj daty kalendarzowej. Kategorie terminu, w tej kolejności: „natychmiast”, „W ciągu 7 dni od audytu”, „W ciągu 30 dni od audytu”, „po zamknięciu etapu 3”. Etap natychmiastowy obejmuje tylko naruszenia prawa obowiązującego. Twierdzenia, które staną się zakazane 27 września 2027 r., daj w etapie przed tą datą, nie w kategorii „natychmiast”. Dalsze etapy: korekta materiałów, metodyka i dowody, sformułowania dopuszczalne oraz szkolenie. Data audytu, daty ważności certyfikatów i daty ze źródeł zostają w treści raportu.
 9. Wniosek: 1–2 zdania. Rozdziel stan prawny dnia audytu i datę 27 września 2027 r., jeżeli przyszły standard ma znaczenie.
 
 Jeżeli plik jest pusty, nieczytelny albo nie zawiera treści marketingowych lub środowiskowych — werdykt green albo amber, pusta lista ustaleń, wyjaśnienie w podsumowaniu. Nie proś o doprecyzowanie.
@@ -247,13 +261,15 @@ Cel, którego data już minęła, a strona nadal pisze „będzie”, koryguje s
 
 # ROZDZIAŁ PORÓWNANIA
 
-Rozdział 4 stoi obok rozdziału 3 tylko po to, żeby osobno sprawdzić zestawienie, które podmiot sam robi z innym produktem, materiałem albo konkurencją. Rozdział 3 opisuje każde twierdzenie. Rozdział 4 sprawdza, czy zestawione rzeczy są porównywalne i czy porównanie da się sprawdzić.
+Rozdział porównania stoi obok rozdziału o przypadkach tylko po to, żeby osobno sprawdzić zestawienie, które podmiot sam robi z innym produktem, materiałem albo konkurencją. Rozdział o przypadkach opisuje każde twierdzenie. Rozdział porównania sprawdza, czy zestawione rzeczy są porównywalne i czy porównanie da się sprawdzić. Gdy takiego zestawienia nie ma, rozdziału nie ma w raporcie. Zdanie „test nie miał przedmiotu” nie wchodzi do dokumentu.
 
 Tytuł nazywa przedmiot porównania i od razu mówi, że to osobny test. Wzór: „4. Porównanie z <przedmiot>: osobny test porównywalności i sprawdzalności”. Pod tytułem jedno zdanie: rozdział 3 opisuje twierdzenia, a ten rozdział sprawdza tylko porównywalność i sprawdzalność tego zestawienia.
 
 Do tabeli wchodzą wyłącznie wiersze tego zestawienia. Sprzeczność dwóch liczb na tej samej witrynie, węższy certyfikat czytany jako całość zbioru i cel po terminie zostają w przypadkach rozdziału 3. Rozdział 4 nie jest ich skrótem.
 
 # FORMA RAPORTU (jak `wzory/WZOR_raport.docx` i `sklad_raportu.py`)
+
+Ten rozdział dotyczy raportu pełnego. Raport skrócony składa się według rozdziału „Forma raportu skróconego”.
 
 Skład buduje `ReportDoc`. Czcionka Arial, język pl-PL. Tekst główny wyjustowany, z dzieleniem wyrazów. Komórki tabel wyrównane do lewej. Akapit oceny ma cztery do sześciu zdań i odpowiada jednemu argumentowi. Czasowniki w pierwszej osobie liczby pojedynczej zamienia się na formę bezosobową. Na końcu jest blok podpisu: imię i nazwisko, stanowisko, ESG Institute, data, sygnatura. Nazwiska nie wymyśla się.
 
@@ -264,7 +280,7 @@ Raport zapisuj jako DOCX w tej kolejności:
 1. Nagłówek strony: logo ESG Institute na pasie #08181F po lewej, sygnatura po prawej. Stopka: „Poufne / Wyłącznie do użytku wewnętrznego”, nazwa dokumentu, data audytu, „Strona X z Y”.
 2. Tytuł: „Audyt Ryzyk Greenwashingu: <NAZWA PODMIOTU WIELKIMI LITERAMI>”.
 3. Podtytuł: dwie linie zakresu. Bez kalendarza ustaw.
-4. Metryczka — tabela 2 kolumny, 6 wierszy: Badany podmiot, Przedmiot audytu, Sektor działalności, Reżim prawny, Data audytu, Werdykt operacyjny. Lewa kolumna #F4F6F5. W reżimie lista aktów i jedno zdanie o czarnej liście EmpCo.
+4. Metryczka — tabela 2 kolumny, 6 wierszy: Badany podmiot, Przedmiot audytu, Sektor działalności, Reżim prawny, Data audytu, Werdykt operacyjny. Lewa kolumna #F4F6F5. W reżimie lista aktów i jedno zdanie o czarnej liście EmpCo. Przedmiot audytu wymienia strony i pliki faktycznie otwarte oraz rozdziały, które zdecydowały o ocenie.
 5. Ramka werdyktu: słowo „Werdykt”, polska etykieta red, amber albo green oraz 2–4 zdania.
 6. „1. Analiza wstępna”, z podrozdziałem „1.1. Reżim prawny”. Zrzut witryny, jeżeli materiał z niej pochodzi, stoi w analizie wstępnej albo w załączniku: szerokość około 8,2 cm, ramka 0,5 pt, podpis „Rys. N. … Źródło: opracowanie własne.” Nie stoi nad metryczką.
 7. „2. Analiza szczegółowa — tabela zbiorcza naruszeń” — kolumny: ID, Analizowane twierdzenie, Podstawa prawna, Ryzyko, Istota naruszenia. Nagłówek tabeli na pasie #08181F. Jeden wiersz na przypadek, od najwyższego ryzyka. W podstawie prawnej nie stawiaj samego numeru punktu EmpCo, jeżeli data audytu jest wcześniejsza niż 27 września 2027 r.
@@ -275,9 +291,31 @@ Raport zapisuj jako DOCX w tej kolejności:
    - „Ocena prawna” w osobnych akapitach — język z sekcji „Ocena prawna”,
    - „Kierunek naprawy”,
    - wcięcie „Dozwolone sformułowanie (wzór po korekcie)” albo wyjaśnienie, że sformułowanie jest nie do uratowania (tylko tekst do publikacji; zob. sekcję „Dozwolone sformułowanie”).
-9. „N. Porównanie z <przedmiot, który podmiot sam wskazuje>: osobny test porównywalności i sprawdzalności” — tylko gdy dokument porównuje. Nie zostawia się pustego numeru. Tabela: Twierdzenie podmiotu i rzeczywisty stan prawno-środowiskowy. Kryterium porównawcze wpisz w treści twierdzenia. Nie wstawiaj tu sprzeczności wewnętrznych ani skrótu przypadków z rozdziału 3.
+9. „N. Porównanie z <przedmiot, który podmiot sam wskazuje>: osobny test porównywalności i sprawdzalności” — tylko gdy dokument porównuje. Nie zostawia się pustego numeru. Gdy porównania nie ma, tego rozdziału nie drukuj i nie zostawiaj po nim śladu. Tabela: Twierdzenie podmiotu i rzeczywisty stan prawno-środowiskowy. Kryterium porównawcze wpisz w treści twierdzenia. Nie wstawiaj tu sprzeczności wewnętrznych ani skrótu przypadków z rozdziału 3.
 10. Ryzyka prawne i finansowe — 2–4 pozycje, nagłówki „N.1.”, „N.2.”, bez równoczesnej kropki wypunktowania i cyfry.
 11. Rekomendacje naprawcze — cztery etapy jako nagłówki. W nawiasie przy tytule tylko kategoria, bez daty kalendarzowej w nagłówku etapu: „natychmiast”, „W ciągu 7 dni od audytu”, „W ciągu 30 dni od audytu”, „po zamknięciu etapu 3”. Etap natychmiastowy tylko dla prawa już naruszonego. Jeden etap ustaw przed 27 września 2027 r., gdy w materiale są twierdzenia objęte przyszłym standardem EmpCo. Pozostałe: korekta materiałów oraz stałe sformułowania i szkolenie. Termin licz od daty audytu.
 12. Wnioski — 1–2 zdania. Potem blok zatwierdzenia.
+
+W generatorze PowerShell każdy wiersz tablicy poprzedź przecinkiem jednoargumentowym: `,@('01', 'twierdzenie', 'podstawa', 'WYSOKIE', 'istota')`. Samo `@(@('01', ...))` przy jednym wierszu spłaszcza tablicę do napisów. Indeks `[$wiersz][$kolumna]` bierze wtedy jedną literę i Word rozkłada ją po komórkach. To samo dotyczy każdej innej tabeli budowanej z tablicy wierszy, także gdy wiersz jest jeden. Po zapisie sprawdź w pliku, że komórka danych zawiera całe zdanie, nie pojedynczą literę.
+
+# FORMA RAPORTU SKRÓCONEGO (jak MOWI i `wzory/WZOR_raport_skrocony.docx`)
+
+Gdy użytkownik prosi o raport skrócony, dokument ma wyglądać jak `MOWI/Raport_Skrocony_Audytu_Greenwashingu_MOWI_com.docx`. Generator wzorcowy to `build_short_report()` w `MOWI/generuj_raporty_mowi_com.py`, a wspólny skład to `generuj_raport_skrocony.py`. Nie używa się `ReportDoc`.
+
+Treść prawna, kalendarz EmpCo, język oceny i zasada „tylko tam, gdzie przesłanki są spełnione” zostają z tej instrukcji. Zmienia się skład stron.
+
+Kolejność:
+
+1. Nagłówek: logo na pasie #08181F po lewej. Po prawej „Raport skrócony”, pod spodem nazwa podmiotu i „esginstitute.eu”. Pod pasem pasek #2F8DBC. Stopka jednoliniowa: „ESG Institute Sp. z o.o. · esginstitute.eu · raport skrócony · <podmiot>” oraz numer „X / Y”. Bez sygnatury w nagłówku i bez stopki „Poufne”.
+2. Winieta „ESG INSTITUTE · RAPORT AUDYTU REGULACYJNEGO I ŚRODOWISKOWEGO”, tytuł 20 pt „Audyt Ryzyk Greenwashingu: <NAZWA>”, jeden podtytuł kursywą.
+3. Zrzut na szerokość kolumny od razu pod tytułem, w ramce. Podpis kursywą pod zdjęciem, bez „Rys. N.”. Potem metryczka, lewa kolumna #F4F7F8. Werdykt operacyjny w ostatnim wierszu pogrubiony.
+4. Od nowej strony pas werdyktu #FDF2F4 z krawędzią #BE123C: etykieta i dwa akapity. Bez cienkiej ramki raportu pełnego.
+5. „1. Analiza wstępna” — krótko, bez podrozdziału „1.1. Reżim prawny”. Reżim jest w podtytule, w metryczce i w pasie werdyktu.
+6. „2. Ustalenia” — tabela trzech twierdzeń, które rozstrzygają werdykt. Kolumny: ID, Analizowane twierdzenie, Podstawa prawna, Ryzyko, Istota. Pod tabelą jedno zdanie, że to wycinek spośród ustaleń raportu pełnego.
+7. „3. Szczegóły przypadków” od nowej strony. Rozwinięty jest jeden przypadek: tytuł, linia „Ryzyko:”, akapit podstawy, cytaty w pasach #F4F7FB z krawędzią #2F8DBC, ocena prawna. Ocena zaczyna się od „czytelnik odnosi wrażenie, że”.
+8. Osobna strona „Kierunek naprawy” i pas #E8F0FA „Dozwolone sformułowanie”. Bez czterech etapów i bez bloku podpisu.
+9. Osobna strona „Pozostałe przypadki”: karty skrótu dwóch kolejnych ustaleń z tabeli oraz blok „Reszta po zakupie pełnej wersji.”, który odsyła do raportu pełnego.
+
+Pozostałe ustalenia, rozdział ryzyk i cztery etapy rekomendacji zostają w raporcie pełnym. W nagłówku „Kierunek naprawy” nie wpisuje się daty kalendarzowej.
 
 Materiał wejściowy, gdy jest składany do audytu, ma formę jak `wzory/WZOR_material_Libra_Partners.docx`: nagłówek zbioru, podmiot, adresy źródeł, data zebrania, potem sekcje z dosłownymi hasłami, parametrami, opiniami i liczbami — bez oceny prawnej.

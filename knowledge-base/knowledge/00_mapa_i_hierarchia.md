@@ -35,17 +35,9 @@
    + certyfikat tylko z systemu spełniającego definicję ECGT + additionality (ponad minimum prawne).
 ```
 
-## Dwa reżimy UE na twierdzenia ekologiczne
+## Reżim UE na twierdzenia ekologiczne
 
-| | **ECGT 2024/825** | **Green Claims COM(2023) 166** |
-|---|---|---|
-| Status IX 2026 | Prawo UE; stosowanie 27.09.2026 | Wniosek wstrzymany (VI 2025); nie prawo |
-| Mechanizm | Czarna lista + definicje w UCPD 2005/29 | Ex-ante: ocena naukowa + weryfikacja strony trzeciej |
-| Ogólne hasła „eko/zielony” | Zakaz, chyba że **uznana wysoka efektywność ekologiczna** (EU Ecolabel / ISO 14024 typ I) | Szczegółowe wymogi dowodzenia art. 3 |
-| Offset → „neutralny klimatycznie” | Zakaz **w każdych okolicznościach** (pkt 4c) | Offsety tylko jako informacja dodatkowa, oddzielona od emisji |
-| Certyfikaty prywatne | Zakaz znaku bez systemu certyfikacji / organu publicznego | Nowe prywatne etykiety środowiskowe zasadniczo zakazane w UE |
-
-W praktyce narzędzia anti-greenwashing od 27 września 2026 opierają się na **ECGT + prawie krajowym (UPNPR już teraz)**, a Green Claims traktuje się jako **wzorzec dobrej praktyki dowodowej**, nie jako obowiązek.
+Narzędzie opiera się na dyrektywie (UE) 2024/825 (ECGT / EmpCo) i na prawie krajowym, w tym na ustawie o przeciwdziałaniu nieuczciwym praktykom rynkowym. Wniosek Komisji COM(2023) 166 (Green Claims) nie jest źródłem tej bazy: Komisja zrezygnowała z tego prawodawstwa, a pliki wniosku zostały usunięte.
 
 ## Dwa kalendarze (UE vs PL)
 

@@ -1,4 +1,4 @@
-# ECGT i Green Claims — reguły twierdzeń ekologicznych
+# ECGT — reguły twierdzeń ekologicznych
 
 > **Aktualizacja 30.10.2026.** Ustawa wdrożeniowa została ogłoszona: ustawa z 4 września 2026 r., Dz.U. 2026 poz. 1353, ogłoszenie 19 października 2026 r., wejście w życie 27 września 2027 r. (art. 3). Do tej daty punktów czarnej listy nie stosuj jako już obowiązującego naruszenia polskiego. Przesłanki pkt 4b nie obejmują „dowodu z innej kategorii”. Pkt 10a wymaga wymogu nałożonego na wszystkie produkty danej kategorii na rynku unijnym i przedstawienia go jako cechy wyróżniającej. Werdykt i zawężenia: `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`. Zdanie poniżej o Senacie i o braku ogłoszenia jest nieaktualne.
 
@@ -43,33 +43,7 @@
 - Ogólne hasło **tylko** gdy przedsiębiorca może wykazać uznaną wysoką efektywność **istotną** dla tego hasła (np. EU Ecolabel na ten produkt).
 - Cele przyszłościowe z planem i niezależnym audytem planu.
 
-## B. Wniosek Green Claims — COM(2023) 166
-
-**Źródło w docx:** błędnie podpięto SWD(2022) 85 (`green_claims_swd.pdf`, 265 s. — impact assessment).  
-**Faktyczny projekt:** `green_claims_proposal.txt`.  
-**Status IX 2026:** negocjacje wstrzymane od czerwca 2025 po zapowiedzi wycofania; wniosek pozostaje na liście „pending” w programie prac Komisji na 2026. **Nie stosować jako obowiązującego prawa.**
-
-### Art. 3 projektu — minimum dowodowe (wzorzec dobrej praktyki)
-
-Ocena twierdzenia ma:
-
-1. określić zakres (cały produkt / część / aspekt / cała działalność);
-2. opierać się na powszechnie uznanych dowodach naukowych i normach;
-3. wykazać **istotność** wpływu w cyklu życia;
-4. przy claimu o „performance” objąć wszystkie istotne aspekty;
-5. nie być równoznaczna z wymogiem prawnym;
-6. wykazać istotną przewagę nad praktyką rynkową w grupie produktowej;
-7. sprawdzić, czy poprawa w jednym obszarze nie szkodzi innemu (klimat, zasoby, woda, zanieczyszczenia, bioróżnorodność, dobrostan zwierząt);
-8. **oddzielić offsety GHG** od emisji, wskazać czy to redukcja czy usuwanie, i opisać integralność;
-9. użyć danych pierwotnych tam, gdzie trader je ma; wtórnych — reprezentatywnych dla łańcucha.
-
-Komisja w uzasadnieniu: **ok. 40%** zbadanych twierdzeń było nieudokumentowanych.
-
-### Relacja ECGT ↔ Green Claims
-
-ECGT = **zakazy**. Green Claims miał dodać **procedurę dowodu i weryfikacji ex-ante**. Bez Green Claims przedsiębiorca i tak musi umieć dowieść twierdzenia (UPNPR art. 5–6 + ECGT 4a), ale nie ma unijnego obowiązku certyfikatu zgodności przed publikacją.
-
-## C. Szybka decyzja dla copy / etykiety / ads
+## B. Szybka decyzja dla copy / etykiety / ads
 
 ```
 HASŁO OGÓLNE (eko, green, sustainable, climate friendly)

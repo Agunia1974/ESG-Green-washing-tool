@@ -14,3 +14,7 @@ Nie pisz „czytelnik wynosi, że”, „czytelnik dowiaduje się, że” ani �
 Ta forma obowiązuje w każdym raporcie, także gdy kanałem jest raport, polityka albo grafika. Szczegóły: `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`, rozdział „Ocena prawna”.
 
 W nagłówkach rekomendacji naprawczych nie wpisuj daty kalendarzowej. Kategorie, w tej kolejności: „natychmiast”, „W ciągu 7 dni od audytu”, „W ciągu 30 dni od audytu”, „po zamknięciu etapu 3”.
+
+# Przegląd witryny
+
+Przed zamknięciem audytu strony przejrzyj menu, stopkę, mapę strony i pliki do pobrania, także w innej części witryny niż hasło. Oświadczenie, politykę i certyfikat otwórz i przeczytaj rozdziały, od których zależy twierdzenie. Przycisk do starszego pliku nie zastępuje nowszego dokumentu w innej zakładce. Szczegóły: `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`, rozdział „Przegląd witryny”.

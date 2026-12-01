@@ -41,25 +41,6 @@
       ]
     },
     {
-      "id": "green_claims_swd",
-      "title": "Green Claims — dokument roboczy Komisji 52022SC0085 (link z Przepisy.docx)",
-      "kind": "eu_doc",
-      "sector": "horyzontalne",
-      "urls": [
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52022SC0085"
-      ]
-    },
-    {
-      "id": "green_claims_proposal",
-      "title": "Wniosek Green Claims Directive COM(2023) 166",
-      "kind": "eu_doc",
-      "sector": "horyzontalne",
-      "note": "Faktyczny projekt dyrektywy; w Przepisy.docx podpięto SWD 52022SC0085",
-      "urls": [
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52023PC0166"
-      ]
-    },
-    {
       "id": "fir_1169",
       "title": "Rozporządzenie (UE) nr 1169/2011 — informacje o żywności",
       "kind": "eu_law",

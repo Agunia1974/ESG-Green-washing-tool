@@ -8,7 +8,7 @@
 | Dyrektywa 2024/825 | Pełny tekst PL, załącznik czarnej listy + FAQ 30.06.2026 + CPC old stock |
 | Transpozycja PL | Druk 2799 (rząd, Art. 3 = 2026) → sprawozdanie 3043 (Art. 3 = 2027) → Senat 825 (Art. 3 = 27.09.2027); proces Senatu 2149 |
 | UOKiK praktyka | Komunikaty + PDF zarzutów: InPost/Allegro/DHL/DPD (VII 2025); Bolt/Tchibo/Zara (I 2026) |
-| „Projekt Dyrektywy Green Claims” (link SWD 52022SC0085) | Pobrano SWD **oraz** COM(2023) 166; status 2026: wniosek wstrzymany |
+| „Projekt Dyrektywy Green Claims” (COM(2023) 166 i SWD(2022) 85) | Usunięte z bazy. Komisja zrezygnowała z tego prawodawstwa. Nie jest źródłem oceny. |
 | 1169/2011, 834/2007, 2018/848, ustawa ekologiczna, EUDR | PDF-y; 834/2007 uchylone; ustawa PL = `D20221370L.pdf` z ISAP |
 | SFDR, Taksonomia, KNF, ESMA | PDF-y + huby HTML; z huba KNF dociągnięto raporty ESA 2024 |
 | CountEmissionsEU | Rozp. 2026/1030 PL i EN |
@@ -20,11 +20,11 @@
 ## Korekty względem brzmienia maila w docx
 
 1. Art. 4 ust. 1 dyrektywy (UE) 2024/825 wyznacza **27 września 2026** jako datę stosowania krajowych przepisów transponujących. To nie jest data wejścia w życie ustawy polskiej. Ustawa z 4 września 2026 r. (**Dz.U. 2026 poz. 1353**, ogłoszona 19 października 2026 r.) wchodzi w życie **27 września 2027 r.** (art. 3). Do tej daty nowe zakazy krajowe nie są naruszeniem już stwierdzonym. Zdanie o braku ogłoszenia w Dz.U. jest nieaktualne. Raport: `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`.
-2. Link „Green Claims” prowadził do SWD(2022) 85, nie do projektu dyrektywy.
-3. 834/2007 nie jest aktualnym reżimem „bio/eko”.
-4. Manuale BREEAM NC v7.1 nie są publicznie pobieralne; jest FAQ + LEED v4.1 BD+C PDF.
-5. `D20071206L.pdf` z ISAP to **tekst ogłoszony 2007**, nie ujednolicony — do stosowania UPNPR używać `upnpr_2.pdf`.
-6. Wytyczne UOKiK o oświadczeniach środowiskowych (IX 2026) **nie są opublikowane** — nie wynajdywać ich treści.
+2. 834/2007 nie jest aktualnym reżimem „bio/eko”.
+3. Manuale BREEAM NC v7.1 nie są publicznie pobieralne; jest FAQ + LEED v4.1 BD+C PDF.
+4. `D20071206L.pdf` z ISAP to **tekst ogłoszony 2007**, nie ujednolicony — do stosowania UPNPR używać `upnpr_2.pdf`.
+5. Wytyczne UOKiK o oświadczeniach środowiskowych (IX 2026) **nie są opublikowane** — nie wynajdywać ich treści.
+6. Ustawa o ochronie sygnalistów (Dz.U. z 2024 r. poz. 928) weszła w życie **25 września 2024 r.** (przepisy ogólne, ochrona, procedury wewnętrzne, przepisy karne) oraz **25 grudnia 2024 r.** (procedury zgłoszeń zewnętrznych do organów publicznych, w tym Prezesa UOKiK, KNF, GIOŚ) — jest aktem w pełni obowiązującym.
 
 ## Licencje i cytowanie
 

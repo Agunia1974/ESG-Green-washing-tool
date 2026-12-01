@@ -60,18 +60,6 @@
     "magic": "%PDF-1.7"
   },
   {
-    "slug": "green_claims_proposal",
-    "item_id": "green_claims_proposal",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52023PC0166",
-    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52023PC0166",
-    "status": 200,
-    "bytes": 1360269,
-    "content_type": "application/pdf",
-    "file": "green_claims_proposal.pdf",
-    "ok": true,
-    "magic": "%PDF-1.5"
-  },
-  {
     "slug": "organic_834",
     "item_id": "organic_834",
     "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/PDF/?uri=CELEX:32007R0834",
@@ -130,18 +118,6 @@
     "file": "organic_848.pdf",
     "ok": true,
     "magic": "%PDF-1.4"
-  },
-  {
-    "slug": "green_claims_swd",
-    "item_id": "green_claims_swd",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52022SC0085",
-    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52022SC0085",
-    "status": 200,
-    "bytes": 4394187,
-    "content_type": "application/pdf",
-    "file": "green_claims_swd.pdf",
-    "ok": true,
-    "magic": "%PDF-1.5"
   },
   {
     "slug": "eudr",

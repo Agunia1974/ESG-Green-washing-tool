@@ -11,7 +11,10 @@ Gdy powstaje raport audytu greenwashingu (analiza materiału marketingowego, ofe
 Formę dokumentu bierz ze wzorca składu obowiązującego od 7 listopada 2026 r., nie kopiuj jego treści:
 
 - materiał wejściowy: `wzory/WZOR_material_Libra_Partners.docx`
-- raport: `wzory/WZOR_raport.docx` oraz `sklad_raportu.py`
+- raport pełny: `wzory/WZOR_raport.docx` oraz `sklad_raportu.py`
+- raport skrócony: `generuj_raport_skrocony.py`, `wzory/WZOR_raport_skrocony.docx` oraz układ `build_short_report()` w `MOWI/generuj_raporty_mowi_com.py`
+
+Gdy użytkownik prosi o raport skrócony, nie używaj `ReportDoc` i nie stosuj akapitu o raporcie pełnym DOCX. Skład ma być taki jak skrócony raport MOWI. Szczegóły: rozdział „Forma raportu skróconego” w `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`.
 
 `wzory/WZOR_raport_Libra_Partners.docx` nie jest wzorem składu.
 
@@ -21,7 +24,9 @@ Metodę oceny bierz z opracowań własnych, nie przenoś ich przykładów na inn
 - `opracowania/Orzecznictwo_TSUE_audyt_greenwashingu.docx`
 - `opracowania/Orzecznictwo_polskie_audyt_greenwashingu.docx`
 
-Raport DOCX: pas #08181F z logo po lewej i sygnaturą po prawej, stopka z poufnością, nazwą dokumentu, datą i numerem strony, tytuł, dwulinijkowy podtytuł, metryczka z lewą kolumną #F4F6F5, jedna cienka ramka werdyktu, analiza wstępna z reżimem prawnym, tabela zbiorcza naruszeń (ID / twierdzenie / podstawa / ryzyko burgundowym pogrubieniem / istota), przypadki z cytatem wypunktowanym, oceną, naprawą i szarym wcięciem wzoru po korekcie, porównanie tylko gdy jest w materiale, ryzyka jako numeracja wielopoziomowa, cztery etapy rekomendacji jako nagłówki, wniosek i blok podpisu. Bez znaku „■”, bez kodów angielskich w nagłówkach i bez pionowej kreski między podstawą a ryzykiem. Tekst główny wyjustowany. Forma bezosobowa.
+Raport pełny DOCX: pas #08181F z logo po lewej i sygnaturą po prawej, stopka z poufnością, nazwą dokumentu, datą i numerem strony, tytuł, dwulinijkowy podtytuł, metryczka z lewą kolumną #F4F6F5, jedna cienka ramka werdyktu, analiza wstępna z reżimem prawnym, tabela zbiorcza naruszeń (ID / twierdzenie / podstawa / ryzyko burgundowym pogrubieniem / istota), przypadki z cytatem wypunktowanym, oceną, naprawą i szarym wcięciem wzoru po korekcie, porównanie tylko gdy jest w materiale, ryzyka jako numeracja wielopoziomowa, cztery etapy rekomendacji jako nagłówki, wniosek i blok podpisu. Bez znaku „■”, bez kodów angielskich w nagłówkach i bez pionowej kreski między podstawą a ryzykiem. Tekst główny wyjustowany. Forma bezosobowa.
+
+Raport skrócony DOCX: pas #08181F z logo i napisem „Raport skrócony”, pasek #2F8DBC, stopka jednoliniowa z numerem „X / Y”, winieta, tytuł, jeden podtytuł, zrzut na szerokość kolumny, metryczka #F4F7F8, werdykt jako pas #FDF2F4 z krawędzią #BE123C, analiza wstępna bez reżimu jako podrozdziału, tabela trzech ustaleń rozstrzygających, jeden przypadek z cytatami w pasach, osobne strony „Kierunek naprawy” i „Pozostałe przypadki” oraz blok „Reszta po zakupie pełnej wersji”. Bez `ReportDoc`, bez bloku podpisu i bez czterech etapów w tym dokumencie.
 
 - Oceniaj wyłącznie przekazany dokument. Nie kończ na brzmieniu przepisu: szukaj wykładni dla podobnego stanu faktycznego lub tematu.
 - Tekst prawa: ISAP (ustawy krajowe), EUR-Lex (prawo UE). Orzecznictwo: EUR-Lex (TSUE), SAOS i baza SN, w sprawach administracyjnych także NSA. Nie wymyślaj artykułów, sygnatur ani tez. Baza `knowledge-base/knowledge/` jest mapą aktów i praktyki UOKiK, nie tekstem obowiązującym i nie zamkniętym zbiorem orzeczeń.

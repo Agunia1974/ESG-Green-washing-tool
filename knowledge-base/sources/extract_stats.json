@@ -110,18 +110,6 @@
     "out": "fir_1169.txt"
   },
   {
-    "file": "green_claims_proposal.pdf",
-    "pages": 80,
-    "chars": 241875,
-    "out": "green_claims_proposal.txt"
-  },
-  {
-    "file": "green_claims_swd.pdf",
-    "pages": 265,
-    "chars": 693280,
-    "out": "green_claims_swd.txt"
-  },
-  {
     "file": "knf_esa.html",
     "chars": 1707,
     "links": 19,

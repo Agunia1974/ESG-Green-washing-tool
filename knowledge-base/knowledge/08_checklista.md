@@ -47,8 +47,6 @@ Dowód musi pasować 1:1 do słów:
 - strona trzecia, jeśli znak lub „zweryfikowane”;
 - dane pierwotne vs. szacunek — ujawnione.
 
-Wzorzec jakości (projekt Green Claims art. 3, nieobowiązkowy): nauka + LCA/istotność + brak szkody w innych obszarach + offsety oddzielone.
-
 ## Krok 4 — filtr sektorowy
 
 **FMCG:** eko/bio = 2018/848; FIR art. 7; EUDR dla 7 towarów.  
