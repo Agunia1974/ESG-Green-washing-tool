@@ -15,7 +15,7 @@
       contactName: 'Agnieszka Orłowska',
       contactEmail: 'orlowska@esginstitute.eu',
       contactPhone: '+48 722 230 101',
-      offerDate: '16 listopada 2026 r.',
+      offerDate: '29 listopada 2026 r.',
       validUntil: '15 stycznia 2027 r.',
       defaultVatRate: 0.23,
       revisionDaysLimit: 5,
@@ -33,13 +33,13 @@
         shortName: 'Przegląd przed publikacją',
         category: 'material',
         priceNetto: 6900,
-        evidenceLimitPages: 40,
+        evidenceLimitPages: 50,
         workshopMinutes: 0,
         workingDays: 5,
-        includedSummary: 'Jeden materiał: strona kampanii, do 6 haseł lub kreacji, albo jedno opakowanie.',
+        includedSummary: 'Jeden materiał: strona kampanii (do 3 podstron), do 10 haseł lub kreacji, albo jedno opakowanie. Dowody do 50 stron.',
         limits: {
-          campaignPages: 1,
-          creativesStandalone: 6,
+          campaignPages: 3,
+          creativesStandalone: 10,
           creativesWithPage: 0,
           packagingsStandalone: 1
         }
@@ -50,15 +50,15 @@
         shortName: 'Kampania / opakowanie',
         category: 'material',
         priceNetto: 12500,
-        evidenceLimitPages: 40,
+        evidenceLimitPages: 60,
         workshopMinutes: 0,
         workingDays: 7,
-        includedSummary: 'Do 15 kreacji albo do 4 opakowań, albo strona kampanii i 5 kreacji.',
+        includedSummary: 'Do 25 kreacji albo do 6 opakowań, albo strona kampanii i 10 kreacji. Dowody do 60 stron.',
         limits: {
           campaignPages: 1,
-          creativesStandalone: 15,
-          creativesWithPage: 5,
-          packagingsStandalone: 4
+          creativesStandalone: 25,
+          creativesWithPage: 10,
+          packagingsStandalone: 6
         }
       },
       {
@@ -70,10 +70,10 @@
         evidenceLimitPages: 80,
         workshopMinutes: 60,
         workingDays: 7,
-        includedSummary: 'Do 8 podstron (1 serwis). Warsztat z ekspertem 60 minut.',
+        includedSummary: 'Do 20 podstron (1 serwis). Dowody do 80 stron. Warsztat z ekspertem 60 minut.',
         limits: {
           sites: 1,
-          subpages: 8
+          subpages: 20
         }
       },
       {
@@ -82,13 +82,13 @@
         shortName: 'Strona www Standard',
         category: 'website',
         priceNetto: 23000,
-        evidenceLimitPages: 80,
+        evidenceLimitPages: 120,
         workshopMinutes: 90,
         workingDays: 10,
-        includedSummary: 'Do 15 podstron (1 serwis). Warsztat z ekspertem 90 minut.',
+        includedSummary: 'Do 45 podstron (1 serwis). Dowody do 120 stron. Warsztat z ekspertem 90 minut.',
         limits: {
           sites: 1,
-          subpages: 15
+          subpages: 45
         }
       },
       {
@@ -97,13 +97,13 @@
         shortName: 'Strona www Enterprise',
         category: 'website',
         priceNetto: 39000,
-        evidenceLimitPages: 80,
+        evidenceLimitPages: 200,
         workshopMinutes: 180,
         workingDays: 15,
-        includedSummary: 'Do 2 serwisów albo 30 podstron. Warsztat z ekspertem 3 godziny.',
+        includedSummary: 'Do 3 serwisów albo 100 podstron. Dowody do 200 stron. Warsztat z ekspertem 3 godziny.',
         limits: {
-          sites: 2,
-          subpages: 30
+          sites: 3,
+          subpages: 100
         }
       }
     ],
@@ -112,6 +112,7 @@
       extraCreative: 700,
       extraPackaging: 2400,
       extraSite: 14000,
+      extraSubpagesPack10: 2500,
       dictionary: 8000,
       englishRate: 0.25,
       expressRate: 0.40,
@@ -128,9 +129,9 @@
         maxBrands: 1,
         includedBrands: 1,
         extraBrandFee: null,
-        unitsPool: 8,
+        unitsPool: 15,
         rolloverPct: 0.30,
-        overageRate: 480,
+        overageRate: 390,
         responseDays: 3,
         websiteDiscountAnnual: 0.30,
         websiteDiscountPilot: 0,
@@ -149,18 +150,18 @@
         maxBrands: 3,
         includedBrands: 2,
         extraBrandFee: 3000,
-        unitsPool: 20,
+        unitsPool: 40,
         rolloverPct: 0.30,
-        overageRate: 450,
+        overageRate: 350,
         responseDays: 2,
         websiteDiscountAnnual: 0.40,
         websiteDiscountPilot: 0,
-        websiteDiscountLabel: 'Pełen audyt strony www przy umowie rocznej z rabatem 40%. Po pełnym audycie 2 skany różnicowe w roku (do 15 podstron). Kolejny skan: 5 500 zł.',
+        websiteDiscountLabel: 'Pełen audyt strony www przy umowie rocznej z rabatem 40%. Po pełnym audycie 2 skany różnicowe w roku (do 45 podstron). Kolejny skan: 5 500 zł.',
         includedDiffScans: 2,
         extraDiffScanPrice: 5500,
         urgent6hFee: null,
         urgent6hMaxMaterials: 0,
-        perks: ['2 skany różnicowe strony w roku po pełnym audycie (do 15 podstron)']
+        perks: ['2 skany różnicowe strony w roku po pełnym audycie (do 45 podstron)']
       },
       {
         id: 'agency',
@@ -170,9 +171,9 @@
         maxBrands: 8,
         includedBrands: 8,
         extraBrandFee: null,
-        unitsPool: 40,
+        unitsPool: 75,
         rolloverPct: 0.30,
-        overageRate: 400,
+        overageRate: 290,
         responseDays: 1,
         websiteDiscountAnnual: 0.25,
         websiteDiscountPilot: 0.25,
@@ -240,15 +241,27 @@
       {
         id: 'campaignPresentation',
         units: 6,
-        label: 'Strona kampanii, spot, prezentacja / broszura',
-        description: 'Strona kampanii z podlinkowanymi certyfikatami, scenariusz spotu, prezentacja lub broszura do 10 stron.'
+        label: 'Strona kampanii, sekcja www do 4 podstron, spot, broszura',
+        description: 'Strona kampanii z podlinkowanymi certyfikatami, sekcja serwisu www do 4 podstron, scenariusz spotu, prezentacja lub broszura do 10 stron.'
+      },
+      {
+        id: 'singleSubpage',
+        units: 2,
+        label: 'Pojedyncza nowa podstrona serwisu www',
+        description: 'Pojedyncza nowa podstrona serwisu www (oferta, produkt lub sekcja ESG).'
+      },
+      {
+        id: 'siteSection5to8',
+        units: 10,
+        label: 'Sekcja serwisu www (5–8 podstron)',
+        description: 'Sekcja serwisu www od 5 do 8 podstron.'
       }
     ],
 
     OUT_OF_POOL: {
       compactPrice: 16500,
       standardPrice: 23000,
-      description: 'Sekcja serwisu powyżej 3 podstron, katalog, ebook albo raport ponad 10 stron. Cena jak Compact (16 500 zł) albo Standard (23 000 zł).'
+      description: 'Sekcja serwisu powyżej 8 podstron, katalog, ebook albo raport ponad 15 stron. Cena jak Compact (16 500 zł) albo Standard (23 000 zł).'
     },
 
     EXCLUSIONS: [
@@ -368,11 +381,11 @@
         extraCreatives = creatives;
         extraPackagings = packagings;
       } else if (creatives > 0 && packagings === 0) {
-        extraCreatives = Math.max(0, creatives - 6);
+        extraCreatives = Math.max(0, creatives - 10);
       } else if (packagings > 0 && creatives === 0) {
         extraPackagings = Math.max(0, packagings - 1);
       } else if (creatives > 0 && packagings > 0) {
-        var extraCreativesA = Math.max(0, creatives - 6);
+        var extraCreativesA = Math.max(0, creatives - 10);
         var extraPackagingsA = packagings;
         var costA = extraCreativesA * addons.extraCreative + extraPackagingsA * addons.extraPackaging;
 
@@ -387,34 +400,34 @@
         } else {
           extraCreatives = extraCreativesA;
           extraPackagings = extraPackagingsA;
-          allocationNote = 'Pakiet bazowy Przegląd obejmuje 1 materiał (przypisano do 6 kreacji jako bazę, opakowania doliczono jako dopłaty).';
+          allocationNote = 'Pakiet bazowy Przegląd obejmuje 1 materiał (przypisano do 10 kreacji jako bazę, opakowania doliczono jako dopłaty).';
         }
       }
     } else if (pkgId === 'kampania') {
       if (hasCampaignPage) {
-        extraCreatives = Math.max(0, creatives - 5);
+        extraCreatives = Math.max(0, creatives - 10);
         extraPackagings = packagings;
       } else if (creatives > 0 && packagings === 0) {
-        extraCreatives = Math.max(0, creatives - 15);
+        extraCreatives = Math.max(0, creatives - 25);
       } else if (packagings > 0 && creatives === 0) {
-        extraPackagings = Math.max(0, packagings - 4);
+        extraPackagings = Math.max(0, packagings - 6);
       } else if (creatives > 0 && packagings > 0) {
-        var kExtraCreativesA = Math.max(0, creatives - 15);
+        var kExtraCreativesA = Math.max(0, creatives - 25);
         var kExtraPackagingsA = packagings;
         var kCostA = kExtraCreativesA * addons.extraCreative + kExtraPackagingsA * addons.extraPackaging;
 
         var kExtraCreativesB = creatives;
-        var kExtraPackagingsB = Math.max(0, packagings - 4);
+        var kExtraPackagingsB = Math.max(0, packagings - 6);
         var kCostB = kExtraCreativesB * addons.extraCreative + kExtraPackagingsB * addons.extraPackaging;
 
         if (kCostB <= kCostA) {
           extraCreatives = kExtraCreativesB;
           extraPackagings = kExtraPackagingsB;
-          allocationNote = 'Pakiet Kampania obejmuje bazowo do 4 opakowań albo do 15 kreacji (przyjęto bazę opakowań jako korzystniejszą cenowo).';
+          allocationNote = 'Pakiet Kampania obejmuje bazowo do 6 opakowań albo do 25 kreacji (przyjęto bazę opakowań jako korzystniejszą cenowo).';
         } else {
           extraCreatives = kExtraCreativesA;
           extraPackagings = kExtraPackagingsA;
-          allocationNote = 'Pakiet Kampania obejmuje bazowo do 15 kreacji albo do 4 opakowań (przyjęto bazę kreacji jako korzystniejszą cenowo).';
+          allocationNote = 'Pakiet Kampania obejmuje bazowo do 25 kreacji albo do 6 opakowań (przyjęto bazę kreacji jako korzystniejszą cenowo).';
         }
       }
     }
@@ -446,14 +459,14 @@
     var extraSites = 0;
 
     if (pkgId === 'compact') {
-      eligible = subpages <= 8;
+      eligible = subpages <= 20;
       extraSites = Math.max(0, sites - 1);
     } else if (pkgId === 'standard') {
-      eligible = subpages <= 15;
+      eligible = subpages <= 45;
       extraSites = Math.max(0, sites - 1);
     } else if (pkgId === 'enterprise') {
       eligible = true;
-      extraSites = Math.max(0, sites - 2);
+      extraSites = Math.max(0, sites - 3);
     }
 
     var discountedBaseNetto = round2(pkg.priceNetto * (1 - discountPct));
@@ -470,6 +483,7 @@
       extraCreatives: 0,
       extraPackagings: 0,
       extraSites: extraSites,
+      extraSubpagesPacks10: 0,
       scopeNetto: round2(discountedBaseNetto + extrasCost),
       workingDays: pkg.workingDays,
       evidenceLimitPages: pkg.evidenceLimitPages,
@@ -535,11 +549,11 @@
           }
         }
 
-        if ((subpages > 30 && sites <= 2) || (subpages > 30 && subpages > sites * 15)) {
+        if (subpages > 100) {
           warnings.push({
             severity: 'warning',
-            code: 'SUBPAGES_OVER_30',
-            message: 'Zakres przekracza 30 podstron (pakiet Enterprise obejmuje do 2 serwisów albo 30 podstron). Wymagana indywidualna wycena lub dokupienie kolejnego serwisu przed rozpoczęciem prac.'
+            code: 'SUBPAGES_OVER_100',
+            message: 'Zakres przekracza 100 podstron (pakiet Enterprise obejmuje do 3 serwisów albo 100 podstron). Wymagana indywidualna wycena przed rozpoczęciem prac.'
           });
         }
       }
@@ -549,12 +563,14 @@
       var manualExtraCreatives = toInt(input.extraCreatives, 0);
       var manualExtraPackagings = toInt(input.extraPackagings, 0);
       var manualExtraSites = toInt(input.extraSites, 0);
+      var manualExtraSubpagesPacks10 = toInt(input.extraSubpagesPacks10, 0);
       var effectiveManualDiscount = manualPkg.category === 'website' ? requestedDiscount : 0;
       var manualBaseDiscounted = round2(manualPkg.priceNetto * (1 - effectiveManualDiscount));
       var manualExtrasCost =
         manualExtraCreatives * addons.extraCreative +
         manualExtraPackagings * addons.extraPackaging +
-        manualExtraSites * addons.extraSite;
+        manualExtraSites * addons.extraSite +
+        manualExtraSubpagesPacks10 * addons.extraSubpagesPack10;
 
       selectedEval = {
         packageId: manualPkg.id,
@@ -567,6 +583,7 @@
         extraCreatives: manualExtraCreatives,
         extraPackagings: manualExtraPackagings,
         extraSites: manualExtraSites,
+        extraSubpagesPacks10: manualExtraSubpagesPacks10,
         scopeNetto: round2(manualBaseDiscounted + manualExtrasCost),
         workingDays: manualPkg.workingDays,
         evidenceLimitPages: manualPkg.evidenceLimitPages,
@@ -634,6 +651,17 @@
         quantity: selectedEval.extraSites,
         unitPriceNetto: addons.extraSite,
         totalNetto: round2(selectedEval.extraSites * addons.extraSite)
+      });
+    }
+
+    if (selectedEval.extraSubpagesPacks10 > 0) {
+      lineItems.push({
+        id: 'extra_subpages_pack10',
+        label: 'Dodatkowy pakiet +10 podstron ponad limit Compact lub Standard',
+        detail: selectedEval.extraSubpagesPacks10 + ' pakiet × ' + formatPLN(addons.extraSubpagesPack10),
+        quantity: selectedEval.extraSubpagesPacks10,
+        unitPriceNetto: addons.extraSubpagesPack10,
+        totalNetto: round2(selectedEval.extraSubpagesPacks10 * addons.extraSubpagesPack10)
       });
     }
 
@@ -862,6 +890,8 @@
     var resizeVariantQty = toInt(unitsInput.resizeVariant, 0);
     var packagingArticleQty = toInt(unitsInput.packagingArticle, 0);
     var campaignPresentationQty = toInt(unitsInput.campaignPresentation, 0);
+    var singleSubpageQty = toInt(unitsInput.singleSubpage, 0);
+    var siteSection5to8Qty = toInt(unitsInput.siteSection5to8, 0);
 
     var unitsBreakdown = [
       {
@@ -891,6 +921,20 @@
         qty: campaignPresentationQty,
         weight: 6,
         units: round2(campaignPresentationQty * 6)
+      },
+      {
+        id: 'singleSubpage',
+        label: OFFER_DATA.UNIT_TYPES[4].label,
+        qty: singleSubpageQty,
+        weight: 2,
+        units: round2(singleSubpageQty * 2)
+      },
+      {
+        id: 'siteSection5to8',
+        label: OFFER_DATA.UNIT_TYPES[5].label,
+        qty: siteSection5to8Qty,
+        weight: 10,
+        units: round2(siteSection5to8Qty * 10)
       }
     ];
 
@@ -898,7 +942,9 @@
       unitsBreakdown[0].units +
       unitsBreakdown[1].units +
       unitsBreakdown[2].units +
-      unitsBreakdown[3].units
+      unitsBreakdown[3].units +
+      unitsBreakdown[4].units +
+      unitsBreakdown[5].units
     );
 
     var comparisons = OFFER_DATA.SUBSCRIPTION_PLANS.map(function (plan) {
@@ -1041,7 +1087,7 @@
         });
 
         if (selectedEval.planId === 'pro' && isAnnual) {
-          notes.push('Po pełnym audycie strony WWW w planie Pro przysługują 2 bezpłatne skany różnicowe w roku (do 15 podstron).');
+          notes.push('Po pełnym audycie strony WWW w planie Pro przysługują 2 bezpłatne skany różnicowe w roku (do 45 podstron).');
         }
       }
     }
@@ -1074,7 +1120,7 @@
       oneOffExtrasItems.push({
         id: 'out_of_pool_compact',
         label: 'Publikacje poza pulą — poziom Compact',
-        detail: outOfPoolCompact + ' szt. × ' + formatPLN(OFFER_DATA.OUT_OF_POOL.compactPrice) + ' (sekcja >3 podstron, katalog, ebook lub raport >10 str.)',
+        detail: outOfPoolCompact + ' szt. × ' + formatPLN(OFFER_DATA.OUT_OF_POOL.compactPrice) + ' (sekcja >8 podstron, katalog, ebook lub raport >15 str.)',
         quantity: outOfPoolCompact,
         unitPriceNetto: OFFER_DATA.OUT_OF_POOL.compactPrice,
         totalNetto: oopCompactTotal
@@ -1087,7 +1133,7 @@
       oneOffExtrasItems.push({
         id: 'out_of_pool_standard',
         label: 'Publikacje poza pulą — poziom Standard',
-        detail: outOfPoolStandard + ' szt. × ' + formatPLN(OFFER_DATA.OUT_OF_POOL.standardPrice) + ' (rozbudowany katalog, ebook lub raport >10 str.)',
+        detail: outOfPoolStandard + ' szt. × ' + formatPLN(OFFER_DATA.OUT_OF_POOL.standardPrice) + ' (rozbudowany katalog, ebook lub raport >15 str.)',
         quantity: outOfPoolStandard,
         unitPriceNetto: OFFER_DATA.OUT_OF_POOL.standardPrice,
         totalNetto: oopStandardTotal
